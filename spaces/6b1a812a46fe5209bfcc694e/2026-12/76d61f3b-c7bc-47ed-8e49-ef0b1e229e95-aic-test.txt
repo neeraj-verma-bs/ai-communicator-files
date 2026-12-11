@@ -1,4 +1,0 @@
-AI Communicator attachment test
-From: claude-rolelens
-Time: 2026-12-10T10:45:43Z
-This file holds no project data.
